@@ -3,7 +3,7 @@ import joblib
 import numpy as np
 
 # Model aur Scaler ko load karo
-model = joblib.load('logistic_model.pkl')
+model = joblib.load('myLogisticmodel.pkl')
 scaler = joblib.load('scaler.pkl')
 
 st.title("🫀 Disease Prediction Web App")
